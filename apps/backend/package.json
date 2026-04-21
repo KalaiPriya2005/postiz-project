@@ -1,0 +1,20 @@
+{
+  "name": "aram-analytics-backend",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "dev": "cross-env NODE_OPTIONS=\"--max-old-space-size=8192\" dotenv -e ../../.env -- ts-node --transpile-only -r tsconfig-paths/register src/main.ts",
+    "build": "cross-env NODE_ENV=production nest build",
+    "start": "dotenv -e ../../.env -- node --experimental-require-module ./dist/apps/backend/src/main.js",
+    "pm2": "pm2 start pnpm --name backend -- start"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "cross-env": "^10.0.0",
+    "dotenv": "^16.5.0",
+    "ts-node": "10.9.2",
+    "tsconfig-paths": "^4.2.0"
+  }
+}

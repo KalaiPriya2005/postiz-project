@@ -1,0 +1,9 @@
+﻿CONTAINER ID   IMAGE                                                 COMMAND                  CREATED        STATUS          PORTS                                         NAMES
+81df6cb8588d   redis:7-alpine                                        "docker-entrypoint.sΓÇª"   19 hours ago   Up 2 minutes    0.0.0.0:6379->6379/tcp, [::]:6379->6379/tcp   aram-analytics-redis
+375993aa9a22   postgres:17-alpine                                    "docker-entrypoint.sΓÇª"   19 hours ago   Up 2 minutes    0.0.0.0:5432->5432/tcp, [::]:5432->5432/tcp   aram-analytics-postgres
+176c5eb8fba7   temporalio/admin-tools:1.28.1-tctl-1.18.4-cli-1.4.1   "tini -- sleep infinΓÇª"   2 weeks ago    Up 55 seconds                                                 temporal-admin-tools
+e851b9df11c2   redis/redisinsight:latest                             "./docker-entry.sh nΓÇª"   2 weeks ago    Up 2 minutes    0.0.0.0:5540->5540/tcp, [::]:5540->5540/tcp   aram-analytics-redisinsight
+c83e1872a1fa   postgres:16                                           "docker-entrypoint.sΓÇª"   2 weeks ago    Up 57 seconds   5432/tcp                                      temporal-postgresql
+6a9f329a8ff1   elasticsearch:7.17.27                                 "/bin/tini -- /usr/lΓÇª"   2 weeks ago    Up 57 seconds   9200/tcp, 9300/tcp                            temporal-elasticsearch
+26afe42a7f32   dpage/pgadmin4:latest                                 "/entrypoint.sh"         2 weeks ago    Up 2 minutes    0.0.0.0:8081->80/tcp, [::]:8081->80/tcp       aram-analytics-pg-admin
+068db49fbea0   temporalio/ui:2.34.0                                  "./start-ui-server.sh"   2 weeks ago    Up 57 seconds   0.0.0.0:8080->8080/tcp, [::]:8080->8080/tcp   temporal-ui

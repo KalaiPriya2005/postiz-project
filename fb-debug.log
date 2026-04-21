@@ -1,0 +1,379 @@
+[2026-03-21T11:27:02.317Z] [Facebook Auth] Starting authentication with code: "AQCyPZY4My..."
+[2026-03-21T11:27:02.319Z] [Facebook Auth] Fetching initial access token... 
+[2026-03-21T11:27:03.944Z] [Facebook Auth] Initial token response: {
+  "access_token": "EAAL1OSILhDwBROMl5uaFao4mOhqYvaTVLIejZCHIYasmYvhCJgnApvUKmDouOPdBOIJPJLtrNpZAvCwUdDFNVCfiFHJm9hRv6UtpmOqci6aOyOgDAr2ZCWaxuQvZC5uRF4lVDIp1GStTVavo0qht0mxLgIcjGYCfBjjpZAMH9ner28DsqKiM8ucmmZBkZBWzthX3CyAwSWw65XDKjARVQjjWk00QSCcjyyldKw7WySArNbnQEhJIRjy12COZCc5v3akOND6ugwYZBVBYULFGOSN43wZBHZBAoOjervWtZBfn",
+  "token_type": "bearer",
+  "expires_in": 5181080
+}
+[2026-03-21T11:27:06.962Z] [Facebook Pages] User Identity: {
+  "id": "122101499378983487",
+  "name": "Kalai Priya R"
+}
+[2026-03-21T11:27:07.378Z] [Facebook Pages] Granted Permissions: [
+  "pages_show_list",
+  "pages_read_engagement",
+  "pages_manage_posts",
+  "public_profile"
+]
+[2026-03-21T11:27:07.380Z] [Facebook Pages] Fetching from User Accounts/Managed Pages: https://graph.facebook.com/v20.0/me/accounts?fields=id,username,name,picture.type(large)&limit=100&a... 
+[2026-03-21T11:27:07.842Z] [Facebook Pages] User Accounts/Managed Pages Raw Response (First Page): {
+  "data": []
+}
+[2026-03-21T11:27:07.843Z] [Facebook Pages] User Accounts/Managed Pages response: 0 items found 
+[2026-03-21T11:42:29.040Z] [Facebook Auth] Starting authentication with code: "AQA2hVfiRG..."
+[2026-03-21T11:42:29.041Z] [Facebook Auth] Fetching initial access token... 
+[2026-03-21T11:42:30.286Z] [Facebook Auth] Initial token response: {
+  "access_token": "EAAL1OSILhDwBRBrV0i3Q6QirROTCbINUCq1jYkDOmEzZAeNGV03VHJMVuPPDLryQ5OrZAySvOZAAJZBha0l7cfMhnwDZCN6mZBehYTNZAGgFikjEoGSKY96KmQt2nPj2kmyoBiXmZCZC8ra2N4WVdxIjFk6og0lyje5AGpUmPPnp4oOxqWHK6y5DpP2LWqTkL6Tz9vpR4n4iQZArWbKw4qiZArmg6KEwaFtgbCl0v4PXXr6HPqZBNKaN6GmIZCnMG907sHZAPKbmqiH2Bum0jJW3hGzrZCkNWjbxfjPFdVCTZCXE",
+  "token_type": "bearer",
+  "expires_in": 5180154
+}
+[2026-03-21T11:42:31.748Z] [Facebook Pages] User Identity: {
+  "id": "122101499378983487",
+  "name": "Kalai Priya R"
+}
+[2026-03-21T11:42:32.103Z] [Facebook Pages] Granted Permissions: [
+  "pages_show_list",
+  "pages_read_engagement",
+  "pages_manage_posts",
+  "public_profile"
+]
+[2026-03-21T11:42:32.105Z] [Facebook Pages] Fetching from User Accounts/Managed Pages: https://graph.facebook.com/v20.0/me/accounts?fields=id,username,name,picture.type(large)&limit=100&a... 
+[2026-03-21T11:42:32.449Z] [Facebook Pages] User Accounts/Managed Pages Raw Response (First Page): {
+  "data": []
+}
+[2026-03-21T11:42:32.451Z] [Facebook Pages] User Accounts/Managed Pages response: 0 items found 
+[2026-03-21T11:42:32.451Z] [Facebook Pages] Fetching Businesses... 
+[2026-03-21T11:42:32.932Z] [Facebook Pages] Businesses Response: {
+  "error": {
+    "message": "(#100) Missing Permission",
+    "type": "OAuthException",
+    "code": 100,
+    "fbtrace_id": "A9iWKwKfGu1R_6yKUzh58KF"
+  }
+}
+[2026-03-21T11:42:32.933Z] [Facebook Pages] Business API error: {
+  "message": "(#100) Missing Permission",
+  "type": "OAuthException",
+  "code": 100,
+  "fbtrace_id": "A9iWKwKfGu1R_6yKUzh58KF"
+}
+[2026-03-21T11:50:49.841Z] [Facebook Auth] Starting authentication with code: "AQD_4uQoJ3..."
+[2026-03-21T11:50:49.843Z] [Facebook Auth] Fetching initial access token... 
+[2026-03-21T11:50:50.698Z] [Facebook Auth] Initial token response: {
+  "access_token": "EAAL1OSILhDwBRFrdOQkcRtVP3CcxfXadhEPe5YFeFd7jfB71UUwI5iur3GeE42TTsgEMEms2vwgpRFGl2ebcNJLcQSOpQBDSTuQye92rXsKjxxQo9lTNLqWE6A17FWDxhkUiydPbwumhJHM8p1f9fsw2shWQCtmirG1MHPpAJRgGlZBFm5zKtMdzZCcb7RvxZCy3OvKSUn31ROfCItWkMQs0kCSsRMcH6DdOsZAVincOW9yjKBfQoWogNyuGDmQOAZAAc00p1rKIu5N8pPmzlXhDeD6unicb34UgY",
+  "token_type": "bearer",
+  "expires_in": 5179653
+}
+[2026-03-21T11:50:53.754Z] [Facebook Pages] User Identity: {
+  "id": "122101499378983487",
+  "name": "Kalai Priya R"
+}
+[2026-03-21T11:50:54.293Z] [Facebook Pages] Granted Permissions: [
+  "pages_show_list",
+  "pages_read_engagement",
+  "pages_manage_posts",
+  "public_profile"
+]
+[2026-03-21T11:50:54.294Z] [Facebook Pages] Fetching from User Accounts/Managed Pages: https://graph.facebook.com/v20.0/me/accounts?fields=id,username,name,picture.type(large)&limit=100&a... 
+[2026-03-21T11:50:54.810Z] [Facebook Pages] User Accounts/Managed Pages Raw Response (First Page): {
+  "data": []
+}
+[2026-03-21T11:50:54.812Z] [Facebook Pages] User Accounts/Managed Pages response: 0 items found 
+[2026-03-21T11:50:54.813Z] [Facebook Pages] Fetching Businesses... 
+[2026-03-21T11:50:55.180Z] [Facebook Pages] Businesses Response: {
+  "error": {
+    "message": "(#100) Missing Permission",
+    "type": "OAuthException",
+    "code": 100,
+    "fbtrace_id": "AJJhF5XzUfa1O8-rfwFnB64"
+  }
+}
+[2026-03-21T11:50:55.182Z] [Facebook Pages] Business API error: {
+  "message": "(#100) Missing Permission",
+  "type": "OAuthException",
+  "code": 100,
+  "fbtrace_id": "AJJhF5XzUfa1O8-rfwFnB64"
+}
+[2026-03-21T11:58:53.098Z] [Facebook Auth] Starting authentication with code: "AQDGqgCXbK..."
+[2026-03-21T11:58:53.100Z] [Facebook Auth] Fetching initial access token... 
+[2026-03-21T11:58:54.318Z] [Facebook Auth] Initial token response: {
+  "access_token": "EAAL1OSILhDwBRKSANelWMRqSdjp1Ycu1zMicRd8oS4JCt0N0105osN6qy2jx6b7e3pAuNzXhTYwvyNdjIAKcXVX65mkZCZCXoHNABaH4ZCLvR21CFkl6rdKc86FlBlwhO8jtgZCZAGTlThHFQig8k7ul0UOmLIUcGkUlJUeMkZANU3a1Ah6WoS93Us3f95sZBzTPKQZACFinZBwSz46x0ys7ZAcJaoZArIVuVyjT1N1rk9QK1NmZBJxRMSCFN0mL0kTwqj2akvRErEeymvAIC4Cx0XZCTgcSHgKjIWyX1rZAV5",
+  "token_type": "bearer",
+  "expires_in": 5179170
+}
+[2026-03-21T11:58:56.511Z] [Facebook Pages] User Identity: {
+  "id": "122101499378983487",
+  "name": "Kalai Priya R"
+}
+[2026-03-21T11:58:56.929Z] [Facebook Pages] Granted Permissions: [
+  "pages_show_list",
+  "business_management",
+  "pages_read_engagement",
+  "pages_manage_posts",
+  "public_profile"
+]
+[2026-03-21T11:58:56.930Z] [Facebook Pages] Fetching from User Accounts/Managed Pages: https://graph.facebook.com/v20.0/me/accounts?fields=id,username,name,picture.type(large)&limit=100&a... 
+[2026-03-21T11:58:57.646Z] [Facebook Pages] User Accounts/Managed Pages Raw Response (First Page): {
+  "data": [
+    {
+      "id": "1097238050130228",
+      "name": "Aram Analytics",
+      "picture": {
+        "data": {
+          "height": 200,
+          "is_silhouette": false,
+          "url": "https://scontent.ftcr1-1.fna.fbcdn.net/v/t39.30808-1/653793097_122099524586983487_4698118839656062457_n.jpg?stp=c482.0.418.418a_dst-jpg_s200x200_tt6&_nc_cat=108&ccb=1-7&_nc_sid=f907e8&_nc_ohc=DrKni6YwajQQ7kNvwGCec4i&_nc_oc=AdorwRMTjyfomS2b8_wM4pal9iiPVywc1eZS1oLO-QQAb1L3fIb_zjSjGbxnGWoCvvQ&_nc_zt=24&_nc_ht=scontent.ftcr1-1.fna&edm=AGaHXAAEAAAA&_nc_gid=Gc0uOLG64XtJqcdxHhCMWA&_nc_tpa=Q5bMBQHuLpdg8Z3TBxITFuryE-UJSHljQ6oeux9phfPQxwu2JfxFdVOXaAzbeYVvy_XuQL3Yqg_Wf6yk&oh=00_AfyH5kAp6RNbBk8KizFgFetFbFP9F9nz4Q4clq5ka5l_ng&oe=69C473D2",
+          "width": 200
+        }
+      }
+    }
+  ],
+  "paging": {
+    "cursors": {
+      "before": "QVFIU0xVZAnliSE03clZADQ1k1MVZA5SkYtRE5pTDRkOXZALQWVIcGJJNklFRDdaM1FrMm0yQUJWbGlRcHpkRFlhUWhYaW55Ync5eVRLc0lkNmNNNW85ek1YeTdn",
+      "after": "QVFIU0xVZAnliSE03clZADQ1k1MVZA5SkYtRE5pTDRkOXZALQWVIcGJJNklFRDdaM1FrMm0yQUJWbGlRcHpkRFlhUWhYaW55Ync5eVRLc0lkNmNNNW85ek1YeTdn"
+    }
+  }
+}
+[2026-03-21T11:58:57.649Z] [Facebook Pages] User Accounts/Managed Pages response: 1 items found 
+[2026-03-21T11:58:57.651Z] [Facebook Pages] Found User Accounts/Managed Pages page: {
+  "id": "1097238050130228",
+  "name": "Aram Analytics"
+}
+[2026-03-21T11:58:57.655Z] [Facebook Pages] Fetching Businesses... 
+[2026-03-21T11:58:58.290Z] [Facebook Pages] Businesses Response: {
+  "data": [
+    {
+      "id": "1749721199739379",
+      "name": "Aram Analytics"
+    }
+  ],
+  "paging": {
+    "cursors": {
+      "before": "QVFIU0JxZAE9fV082SzlCNzhJb1V0cEQzQTMzN3hPOGRjY2tqaklUX1ZA5OXpLSjh4ZAXo3bUxPV2cwb0VDLWh1SlpmOW94aERiM1YxOXlzLVk5a0ZAJZAlppM2xB",
+      "after": "QVFIU0JxZAE9fV082SzlCNzhJb1V0cEQzQTMzN3hPOGRjY2tqaklUX1ZA5OXpLSjh4ZAXo3bUxPV2cwb0VDLWh1SlpmOW94aERiM1YxOXlzLVk5a0ZAJZAlppM2xB"
+    }
+  }
+}
+[2026-03-21T11:58:58.291Z] [Facebook Pages] Inspecting business: 1749721199739379 (Aram Analytics) 
+[2026-03-21T11:58:58.292Z] [Facebook Pages] Fetching from Business (1749721199739379) Owned Pages: https://graph.facebook.com/v20.0/1749721199739379/owned_pages?fields=id,username,name,picture.type(l... 
+[2026-03-21T11:58:58.786Z] [Facebook Pages] Business (1749721199739379) Owned Pages Raw Response (First Page): {
+  "data": [
+    {
+      "id": "1097238050130228",
+      "name": "Aram Analytics",
+      "picture": {
+        "data": {
+          "height": 200,
+          "is_silhouette": false,
+          "url": "https://scontent.ftcr1-1.fna.fbcdn.net/v/t39.30808-1/653793097_122099524586983487_4698118839656062457_n.jpg?stp=c482.0.418.418a_dst-jpg_s200x200_tt6&_nc_cat=108&ccb=1-7&_nc_sid=f907e8&_nc_ohc=DrKni6YwajQQ7kNvwGCec4i&_nc_oc=AdorwRMTjyfomS2b8_wM4pal9iiPVywc1eZS1oLO-QQAb1L3fIb_zjSjGbxnGWoCvvQ&_nc_zt=24&_nc_ht=scontent.ftcr1-1.fna&edm=AIjiFQ0EAAAA&_nc_gid=Rb6FqzsZ8SJcrIBVPv74Zw&_nc_tpa=Q5bMBQHwokHah1p85CGGR8-wEQqivUiizywXKO-Cs13GMnXegyZH3ys_Uom0h5zavOR6QyQ0q6t1m9sE&oh=00_AfyFjn6eYeVO27JNWTYY8tM50xMdKAA2WVYn3ALf47SZbA&oe=69C473D2",
+          "width": 200
+        }
+      }
+    }
+  ],
+  "paging": {
+    "cursors": {
+      "before": "QVFIU29Fb3pPWmJMelI2QVJmb1BWYmFfZAUVYR0cwdTVISk1vaTkzU0RFY1JqTjJQa3dUbDZAkTF9lM3JKRUl2R3dNMTNhZAk5KUlVwQnlwR1RFUGtYNHdxR0p3",
+      "after": "QVFIU29Fb3pPWmJMelI2QVJmb1BWYmFfZAUVYR0cwdTVISk1vaTkzU0RFY1JqTjJQa3dUbDZAkTF9lM3JKRUl2R3dNMTNhZAk5KUlVwQnlwR1RFUGtYNHdxR0p3"
+    }
+  }
+}
+[2026-03-21T11:58:58.788Z] [Facebook Pages] Business (1749721199739379) Owned Pages response: 1 items found 
+[2026-03-21T11:58:58.789Z] [Facebook Pages] Found Business (1749721199739379) Owned Pages page: {
+  "id": "1097238050130228",
+  "name": "Aram Analytics"
+}
+[2026-03-21T11:58:58.789Z] [Facebook Pages] Fetching from Business (1749721199739379) Client Pages: https://graph.facebook.com/v20.0/1749721199739379/client_pages?fields=id,username,name,picture.type(... 
+[2026-03-21T11:58:59.228Z] [Facebook Pages] Business (1749721199739379) Client Pages Raw Response (First Page): {
+  "data": []
+}
+[2026-03-21T11:58:59.229Z] [Facebook Pages] Business (1749721199739379) Client Pages response: 0 items found 
+[2026-03-21T12:13:17.844Z] [Facebook Auth] Starting authentication with code: "AQBiHxplia..."
+[2026-03-21T12:13:17.845Z] [Facebook Auth] Fetching initial access token... 
+[2026-03-21T12:13:18.413Z] [Facebook Auth] Initial token response: {
+  "access_token": "EAAL1OSILhDwBRCqZBxlbs3IzJNd6WZC2Q0KGrrQsZApZA2LpetiaKRaBa5H7dnTSllJjJroxZClgMjjjyN9wCBuJZB2Xs5ZB04PIms4MgkIlvSCTXUIeNG9YDPoS1WqteF5F0fizlXht3kmHhJUEN04LbgyISjIAQPm0AArtBd2o4R4IOLUDTjZAreMr17onh2cRgxCFphWFdxGgGvMx1xDMeOcthBRxKZBnUQMGBpYM7qLibzZCK1T82p2lgKn3J9rZCAITWOutMohI74GO5FVwmowsoj7qNXcEpwlsz9p",
+  "token_type": "bearer"
+}
+[2026-03-21T12:13:19.938Z] [Facebook Pages] User Identity: {
+  "id": "122101499378983487",
+  "name": "Kalai Priya R"
+}
+[2026-03-21T12:13:20.281Z] [Facebook Pages] Granted Permissions: [
+  "pages_show_list",
+  "business_management",
+  "pages_read_engagement",
+  "pages_manage_posts",
+  "public_profile"
+]
+[2026-03-21T12:13:20.283Z] [Facebook Pages] Fetching from User Accounts/Managed Pages: https://graph.facebook.com/v20.0/me/accounts?fields=id,username,name,picture.type(large)&limit=100&a... 
+[2026-03-21T12:13:20.789Z] [Facebook Pages] User Accounts/Managed Pages Raw Response (First Page): {
+  "data": [
+    {
+      "id": "1097238050130228",
+      "name": "Aram Analytics",
+      "picture": {
+        "data": {
+          "height": 200,
+          "is_silhouette": false,
+          "url": "https://scontent.ftcr1-1.fna.fbcdn.net/v/t39.30808-1/653793097_122099524586983487_4698118839656062457_n.jpg?stp=c482.0.418.418a_dst-jpg_s200x200_tt6&_nc_cat=108&ccb=1-7&_nc_sid=f907e8&_nc_ohc=DrKni6YwajQQ7kNvwGCec4i&_nc_oc=AdorwRMTjyfomS2b8_wM4pal9iiPVywc1eZS1oLO-QQAb1L3fIb_zjSjGbxnGWoCvvQ&_nc_zt=24&_nc_ht=scontent.ftcr1-1.fna&edm=AGaHXAAEAAAA&_nc_gid=Y_zSMDu2NugF1GP58W8JeQ&_nc_tpa=Q5bMBQG0fZqcAbAsv6c-E_PjlTkWSVz-j1kORQGvAKNDYVgNNdMjOD8LN0EuiN2tB5M44OZJAj9bDpjX&oh=00_Afxx4jUo0Kix64d-DFaXUHvvDSxpPohUQplj6DS9G6fZgg&oe=69C473D2",
+          "width": 200
+        }
+      }
+    }
+  ],
+  "paging": {
+    "cursors": {
+      "before": "QVFIU0xVZAnliSE03clZADQ1k1MVZA5SkYtRE5pTDRkOXZALQWVIcGJJNklFRDdaM1FrMm0yQUJWbGlRcHpkRFlhUWhYaW55Ync5eVRLc0lkNmNNNW85ek1YeTdn",
+      "after": "QVFIU0xVZAnliSE03clZADQ1k1MVZA5SkYtRE5pTDRkOXZALQWVIcGJJNklFRDdaM1FrMm0yQUJWbGlRcHpkRFlhUWhYaW55Ync5eVRLc0lkNmNNNW85ek1YeTdn"
+    }
+  }
+}
+[2026-03-21T12:13:20.790Z] [Facebook Pages] User Accounts/Managed Pages response: 1 items found 
+[2026-03-21T12:13:20.791Z] [Facebook Pages] Found User Accounts/Managed Pages page: {
+  "id": "1097238050130228",
+  "name": "Aram Analytics"
+}
+[2026-03-21T12:13:20.791Z] [Facebook Pages] Fetching Businesses... 
+[2026-03-21T12:13:21.157Z] [Facebook Pages] Businesses Response: {
+  "data": [
+    {
+      "id": "1749721199739379",
+      "name": "Aram Analytics"
+    }
+  ],
+  "paging": {
+    "cursors": {
+      "before": "QVFIU0JxZAE9fV082SzlCNzhJb1V0cEQzQTMzN3hPOGRjY2tqaklUX1ZA5OXpLSjh4ZAXo3bUxPV2cwb0VDLWh1SlpmOW94aERiM1YxOXlzLVk5a0ZAJZAlppM2xB",
+      "after": "QVFIU0JxZAE9fV082SzlCNzhJb1V0cEQzQTMzN3hPOGRjY2tqaklUX1ZA5OXpLSjh4ZAXo3bUxPV2cwb0VDLWh1SlpmOW94aERiM1YxOXlzLVk5a0ZAJZAlppM2xB"
+    }
+  }
+}
+[2026-03-21T12:13:21.159Z] [Facebook Pages] Inspecting business: 1749721199739379 (Aram Analytics) 
+[2026-03-21T12:13:21.160Z] [Facebook Pages] Fetching from Business (1749721199739379) Owned Pages: https://graph.facebook.com/v20.0/1749721199739379/owned_pages?fields=id,username,name,picture.type(l... 
+[2026-03-21T12:13:21.584Z] [Facebook Pages] Business (1749721199739379) Owned Pages Raw Response (First Page): {
+  "data": [
+    {
+      "id": "1097238050130228",
+      "name": "Aram Analytics",
+      "picture": {
+        "data": {
+          "height": 200,
+          "is_silhouette": false,
+          "url": "https://scontent.ftcr1-1.fna.fbcdn.net/v/t39.30808-1/653793097_122099524586983487_4698118839656062457_n.jpg?stp=c482.0.418.418a_dst-jpg_s200x200_tt6&_nc_cat=108&ccb=1-7&_nc_sid=f907e8&_nc_ohc=DrKni6YwajQQ7kNvwGCec4i&_nc_oc=AdorwRMTjyfomS2b8_wM4pal9iiPVywc1eZS1oLO-QQAb1L3fIb_zjSjGbxnGWoCvvQ&_nc_zt=24&_nc_ht=scontent.ftcr1-1.fna&edm=AIjiFQ0EAAAA&_nc_gid=ceGsOBSQEP3zRY2sL7-_pg&_nc_tpa=Q5bMBQFRrELf0aR93lumpOBSUKHWMcBpvt2d22SNt0APQwmH5AaOTE9LsXeiu-_q0Ycb9nm5bYrPUh6y&oh=00_Afyam3OhgiifO3EC0Vwp5gV3E-N7W4lmGruwE0_aqUuVGw&oe=69C473D2",
+          "width": 200
+        }
+      }
+    }
+  ],
+  "paging": {
+    "cursors": {
+      "before": "QVFIU29Fb3pPWmJMelI2QVJmb1BWYmFfZAUVYR0cwdTVISk1vaTkzU0RFY1JqTjJQa3dUbDZAkTF9lM3JKRUl2R3dNMTNhZAk5KUlVwQnlwR1RFUGtYNHdxR0p3",
+      "after": "QVFIU29Fb3pPWmJMelI2QVJmb1BWYmFfZAUVYR0cwdTVISk1vaTkzU0RFY1JqTjJQa3dUbDZAkTF9lM3JKRUl2R3dNMTNhZAk5KUlVwQnlwR1RFUGtYNHdxR0p3"
+    }
+  }
+}
+[2026-03-21T12:13:21.585Z] [Facebook Pages] Business (1749721199739379) Owned Pages response: 1 items found 
+[2026-03-21T12:13:21.585Z] [Facebook Pages] Found Business (1749721199739379) Owned Pages page: {
+  "id": "1097238050130228",
+  "name": "Aram Analytics"
+}
+[2026-03-21T12:13:21.586Z] [Facebook Pages] Fetching from Business (1749721199739379) Client Pages: https://graph.facebook.com/v20.0/1749721199739379/client_pages?fields=id,username,name,picture.type(... 
+[2026-03-21T12:13:21.947Z] [Facebook Pages] Business (1749721199739379) Client Pages Raw Response (First Page): {
+  "data": []
+}
+[2026-03-21T12:13:21.948Z] [Facebook Pages] Business (1749721199739379) Client Pages response: 0 items found 
+[2026-03-23T04:48:52.646Z] [Facebook Auth] Starting authentication with code: "AQA09PHCIF..."
+[2026-03-23T04:48:52.647Z] [Facebook Auth] Fetching initial access token... 
+[2026-03-23T04:48:53.535Z] [Facebook Auth] Initial token response: {
+  "access_token": "EAAL1OSILhDwBREJMrc1ZA7UccZB9zgKHML8s6Se50peK7KgWDpaXtx0nOMfH5iZC0qj9P4XgCqURyUfODW9khKTZB6l6tb1Glk9OrM2kLK1ysZApBKI16zZAogz4vF9aU2ZBcZCxew2r7z82dmqafSAWyzkCPf8sArZAShoCVxQNPO9V2VolDBqftHiNMhpPnWCQiyPLdkee6DcZC1z1e3mwGnHUjUE4ceIOHhJpieConVANSqeEI8Li7vUHRjjFD01ZC1S1fy8J0pVWKR3BKJNA0Vo2pfM1AjJZCHd4FgmU",
+  "token_type": "bearer"
+}
+[2026-03-23T04:48:55.384Z] [Facebook Pages] User Identity: {
+  "id": "122101499378983487",
+  "name": "Kalai Priya R"
+}
+[2026-03-23T04:48:55.842Z] [Facebook Pages] Granted Permissions: [
+  "pages_show_list",
+  "business_management",
+  "pages_read_engagement",
+  "pages_manage_posts",
+  "public_profile"
+]
+[2026-03-23T04:48:55.844Z] [Facebook Pages] Fetching from User Accounts/Managed Pages: https://graph.facebook.com/v20.0/me/accounts?fields=id,username,name,picture.type(large)&limit=100&a... 
+[2026-03-23T04:48:56.369Z] [Facebook Pages] User Accounts/Managed Pages Raw Response (First Page): {
+  "data": [
+    {
+      "id": "1097238050130228",
+      "name": "Aram Analytics",
+      "picture": {
+        "data": {
+          "height": 200,
+          "is_silhouette": false,
+          "url": "https://scontent.ftcr1-1.fna.fbcdn.net/v/t39.30808-1/653793097_122099524586983487_4698118839656062457_n.jpg?stp=c482.0.418.418a_dst-jpg_s200x200_tt6&_nc_cat=108&ccb=1-7&_nc_sid=f907e8&_nc_ohc=DrKni6YwajQQ7kNvwHWuAq9&_nc_oc=AdpdvfipJOW5PgGItwuLlYao7WpF6EOFcUGq92L4oa77gWKRkSlisEkfEmemyobzfS4&_nc_zt=24&_nc_ht=scontent.ftcr1-1.fna&edm=AGaHXAAEAAAA&_nc_gid=kTRDKg9mHIX5C2NJvtJ6Zg&_nc_tpa=Q5bMBQEhC6fY2kcavZA6-_l0bYkxfljq9R8U7d9k1GuHuhg8JaA2Wn99aAxLRzB3MYKrC2vGdbwP6-Ei&oh=00_AfxhnNK35LN2X7o8-8O4AXP4yGrpp8wC2waIshmTCYvZyQ&oe=69C6A652",
+          "width": 200
+        }
+      }
+    }
+  ],
+  "paging": {
+    "cursors": {
+      "before": "QVFIU0xVZAnliSE03clZADQ1k1MVZA5SkYtRE5pTDRkOXZALQWVIcGJJNklFRDdaM1FrMm0yQUJWbGlRcHpkRFlhUWhYaW55Ync5eVRLc0lkNmNNNW85ek1YeTdn",
+      "after": "QVFIU0xVZAnliSE03clZADQ1k1MVZA5SkYtRE5pTDRkOXZALQWVIcGJJNklFRDdaM1FrMm0yQUJWbGlRcHpkRFlhUWhYaW55Ync5eVRLc0lkNmNNNW85ek1YeTdn"
+    }
+  }
+}
+[2026-03-23T04:48:56.372Z] [Facebook Pages] User Accounts/Managed Pages response: 1 items found 
+[2026-03-23T04:48:56.372Z] [Facebook Pages] Found User Accounts/Managed Pages page: {
+  "id": "1097238050130228",
+  "name": "Aram Analytics"
+}
+[2026-03-23T04:48:56.373Z] [Facebook Pages] Fetching Businesses... 
+[2026-03-23T04:48:56.972Z] [Facebook Pages] Businesses Response: {
+  "data": [
+    {
+      "id": "1749721199739379",
+      "name": "Aram Analytics"
+    }
+  ],
+  "paging": {
+    "cursors": {
+      "before": "QVFIU0JxZAE9fV082SzlCNzhJb1V0cEQzQTMzN3hPOGRjY2tqaklUX1ZA5OXpLSjh4ZAXo3bUxPV2cwb0VDLWh1SlpmOW94aERiM1YxOXlzLVk5a0ZAJZAlppM2xB",
+      "after": "QVFIU0JxZAE9fV082SzlCNzhJb1V0cEQzQTMzN3hPOGRjY2tqaklUX1ZA5OXpLSjh4ZAXo3bUxPV2cwb0VDLWh1SlpmOW94aERiM1YxOXlzLVk5a0ZAJZAlppM2xB"
+    }
+  }
+}
+[2026-03-23T04:48:56.973Z] [Facebook Pages] Inspecting business: 1749721199739379 (Aram Analytics) 
+[2026-03-23T04:48:56.974Z] [Facebook Pages] Fetching from Business (1749721199739379) Owned Pages: https://graph.facebook.com/v20.0/1749721199739379/owned_pages?fields=id,username,name,picture.type(l... 
+[2026-03-23T04:48:57.525Z] [Facebook Pages] Business (1749721199739379) Owned Pages Raw Response (First Page): {
+  "data": [
+    {
+      "id": "1097238050130228",
+      "name": "Aram Analytics",
+      "picture": {
+        "data": {
+          "height": 200,
+          "is_silhouette": false,
+          "url": "https://scontent.ftcr1-1.fna.fbcdn.net/v/t39.30808-1/653793097_122099524586983487_4698118839656062457_n.jpg?stp=c482.0.418.418a_dst-jpg_s200x200_tt6&_nc_cat=108&ccb=1-7&_nc_sid=f907e8&_nc_ohc=DrKni6YwajQQ7kNvwHWuAq9&_nc_oc=AdpdvfipJOW5PgGItwuLlYao7WpF6EOFcUGq92L4oa77gWKRkSlisEkfEmemyobzfS4&_nc_zt=24&_nc_ht=scontent.ftcr1-1.fna&edm=AIjiFQ0EAAAA&_nc_gid=7kuEv_JHf_-9RnwDwvavbA&_nc_tpa=Q5bMBQHW8Vj0ercBe3DeQnHEB2YcBVe-U0JBUUDRZk9ij-An2kv2_mVFKw183AatPCmPILaGO2ShO5xa&oh=00_AfwLqgOWLIfnJqbtLM-6oOspJS_qjCaEi4RxcW6uZHvdRg&oe=69C6A652",
+          "width": 200
+        }
+      }
+    }
+  ],
+  "paging": {
+    "cursors": {
+      "before": "QVFIU29Fb3pPWmJMelI2QVJmb1BWYmFfZAUVYR0cwdTVISk1vaTkzU0RFY1JqTjJQa3dUbDZAkTF9lM3JKRUl2R3dNMTNhZAk5KUlVwQnlwR1RFUGtYNHdxR0p3",
+      "after": "QVFIU29Fb3pPWmJMelI2QVJmb1BWYmFfZAUVYR0cwdTVISk1vaTkzU0RFY1JqTjJQa3dUbDZAkTF9lM3JKRUl2R3dNMTNhZAk5KUlVwQnlwR1RFUGtYNHdxR0p3"
+    }
+  }
+}
+[2026-03-23T04:48:57.526Z] [Facebook Pages] Business (1749721199739379) Owned Pages response: 1 items found 
+[2026-03-23T04:48:57.526Z] [Facebook Pages] Found Business (1749721199739379) Owned Pages page: {
+  "id": "1097238050130228",
+  "name": "Aram Analytics"
+}
+[2026-03-23T04:48:57.527Z] [Facebook Pages] Fetching from Business (1749721199739379) Client Pages: https://graph.facebook.com/v20.0/1749721199739379/client_pages?fields=id,username,name,picture.type(... 
+[2026-03-23T04:48:57.962Z] [Facebook Pages] Business (1749721199739379) Client Pages Raw Response (First Page): {
+  "data": []
+}
+[2026-03-23T04:48:57.962Z] [Facebook Pages] Business (1749721199739379) Client Pages response: 0 items found 

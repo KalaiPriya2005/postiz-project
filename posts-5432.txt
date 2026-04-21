@@ -1,0 +1,3 @@
+﻿Checking DB: postgresql://aram-analytics-user:aram-analytics-password@127.0.0.1:5432/aram-analytics-db-local
+Posts count: 0
+[]
